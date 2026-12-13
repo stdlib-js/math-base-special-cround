@@ -47,7 +47,7 @@
     "@stdlib/complex-float64-reim": "^0.1.4",
     "@stdlib/math-base-napi-unary": "^0.2.7",
     "@stdlib/math-base-special-round": "^0.3.1",
-    "@stdlib/types": "^0.5.1",
+    "@stdlib/types": "^0.6.0",
     "@stdlib/utils-define-nonenumerable-read-only-property": "^0.2.3",
     "@stdlib/utils-library-manifest": "^0.2.4"
   },
